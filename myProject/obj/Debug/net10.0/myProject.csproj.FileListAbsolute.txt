@@ -1,0 +1,4 @@
+C:\Users\HP\OneDrive\Documents\myProject\obj\Debug\net10.0\myProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Documents\myProject\obj\Debug\net10.0\myProject.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Documents\myProject\obj\Debug\net10.0\myProject.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Documents\myProject\obj\Debug\net10.0\myProject.csproj.CoreCompileInputs.cache

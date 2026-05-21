@@ -1,0 +1,14 @@
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\bin\Debug\net10.0\helloWorld.exe
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\bin\Debug\net10.0\helloWorld.deps.json
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\bin\Debug\net10.0\helloWorld.runtimeconfig.json
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\bin\Debug\net10.0\helloWorld.dll
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\bin\Debug\net10.0\helloWorld.pdb
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\helloWorld.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\helloWorld.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\helloWorld.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\helloWorld.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\helloWorld.dll
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\refint\helloWorld.dll
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\helloWorld.pdb
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\helloWorld.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Documents\helloWorld\helloWorld\obj\Debug\net10.0\ref\helloWorld.dll

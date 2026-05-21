@@ -1,0 +1,14 @@
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\MyAssignment5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\MyAssignment5.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\MyAssignment5.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\MyAssignment5.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Documents\MyAssignment5\bin\Debug\net10.0\MyAssignment5.exe
+C:\Users\HP\OneDrive\Documents\MyAssignment5\bin\Debug\net10.0\MyAssignment5.deps.json
+C:\Users\HP\OneDrive\Documents\MyAssignment5\bin\Debug\net10.0\MyAssignment5.runtimeconfig.json
+C:\Users\HP\OneDrive\Documents\MyAssignment5\bin\Debug\net10.0\MyAssignment5.dll
+C:\Users\HP\OneDrive\Documents\MyAssignment5\bin\Debug\net10.0\MyAssignment5.pdb
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\MyAssignment5.dll
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\refint\MyAssignment5.dll
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\MyAssignment5.pdb
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\MyAssignment5.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Documents\MyAssignment5\obj\Debug\net10.0\ref\MyAssignment5.dll
