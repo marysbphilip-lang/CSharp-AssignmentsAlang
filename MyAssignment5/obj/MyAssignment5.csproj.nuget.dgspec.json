@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\MyAssignment5.csproj": {}
+    "c:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\MyAssignment5.csproj": {}
   },
   "projects": {
-    "C:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\MyAssignment5.csproj": {
+    "c:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\MyAssignment5.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\MyAssignment5.csproj",
+        "projectUniqueName": "c:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\MyAssignment5.csproj",
         "projectName": "MyAssignment5",
-        "projectPath": "C:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\MyAssignment5.csproj",
+        "projectPath": "c:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\MyAssignment5.csproj",
         "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\obj\\",
+        "outputPath": "c:\\Users\\HP\\OneDrive\\Documents\\MyAssignment5\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config"
